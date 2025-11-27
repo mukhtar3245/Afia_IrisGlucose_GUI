@@ -1,0 +1,4 @@
+opencv-python==4.8.1.78
+Pillow==10.0.1
+boto3==1.29.7
+tkinter
