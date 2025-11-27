@@ -31,3 +31,4 @@ A Python GUI application for capturing iris images and glucose readings, with AW
 2. Click "Start Camera" to begin preview
 3. Click "Capture & Upload" to save image to AWS
 4. Click "Stop Camera" when finished
+# Afia_IrisGlucose_GUI
